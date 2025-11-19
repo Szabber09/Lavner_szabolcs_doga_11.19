@@ -1,0 +1,30 @@
+body {
+    padding: 10px;
+    margin: auto;
+}
+a {
+margin: auto;
+padding: 10px;
+}
+main {
+margin: auto;
+padding: 10px;
+}
+div {
+margin: auto;
+padding: 10px;
+}
+aside{
+    margin: auto;
+    padding: 10px;
+    
+}
+img{
+    border-radius: 10px solid black;
+    margin: auto;
+    padding: 10px;
+}
+
+nav{
+    background-color: black;
+}
